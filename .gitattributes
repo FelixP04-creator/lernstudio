@@ -1,0 +1,14 @@
+* text=auto
+
+# Shell-Skripte brauchen LF, sonst startet bash auf dem Mac nicht.
+*.sh text eol=lf
+
+*.rs   text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.plist text eol=lf
+
+*.png binary
+*.icns binary
+*.exe binary

@@ -1,0 +1,27 @@
+[package]
+name = "lernstudio"
+version = "1.0.0"
+edition = "2021"
+description = "Lernstudio - a modern, local-first spaced repetition study app"
+
+[dependencies]
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts"] }
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true
+
+# Used by cargo-bundle ("cargo bundle --release"). The script in apple/ builds
+# the same app without extra tooling.
+[package.metadata.bundle]
+name = "Lernstudio"
+identifier = "de.lernstudio.study"
+icon = ["apple/icon/icon_512.png"]
+version = "1.0.0"
+copyright = "© 2026 Lernstudio"
+category = "Education"
+short_description = "Karteikarten lernen mit FSRS-6"
+long_description = "Lernstudio ist eine lokale Lern-App mit Deckbaum, Kartenvorlagen, Volltextsuche, FSRS-6-Planung und Statistik."
+osx_minimum_system_version = "11.0"
