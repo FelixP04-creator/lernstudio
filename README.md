@@ -5,10 +5,10 @@ Geschrieben in Rust mit egui, läuft auf Windows, macOS und Linux.
 
 ## Download
 
-**Mac:** [Aktuelle Version herunterladen](../../releases/latest) — `.dmg` öffnen,
+**Mac:** [Aktuelle Version herunterladen](https://github.com/FelixP04-creator/lernstudio/releases/latest) — `.dmg` öffnen,
 App nach **Programme** ziehen. Beim ersten Start blockt macOS die App, weil sie
 nicht bei Apple notarisiert ist. Die Anleitung dazu steht in den
-[Release-Notes](../../releases/latest).
+[Release-Notes](https://github.com/FelixP04-creator/lernstudio/releases/latest).
 
 **Windows / Linux:** selbst bauen (siehe unten).
 
